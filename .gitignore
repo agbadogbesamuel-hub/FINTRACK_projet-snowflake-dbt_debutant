@@ -1,0 +1,8 @@
+# Fichiers generes par dbt (ne pas publier)
+target/
+dbt_packages/
+logs/
+
+# Identifiants
+profiles.yml
+.env
